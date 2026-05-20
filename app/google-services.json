@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "115399232323",
+    "project_id": "lab-7a---shaza-syauqina",
+    "storage_bucket": "lab-7a---shaza-syauqina.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:115399232323:android:a78d1997ef3644517abdf6",
+        "android_client_info": {
+          "package_name": "com.example.lab7a_shazasyauqina"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxLfIwM7QTlKXzoLZrt5Gub8qjCRqS4xs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
